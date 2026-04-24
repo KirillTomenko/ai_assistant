@@ -135,7 +135,7 @@ class AnthropicAgent:
         try:
             resp = self._client.messages.create(
                 model=self.model,
-                max_tokens=16000,
+                max_tokens=20000,
                 temperature=1,            # обязательно для thinking
                 thinking={
                     "type": "enabled",
